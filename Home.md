@@ -1,9 +1,4 @@
 # 소개
-<p align="center">
-  <a href="https://github.com/Algorithm-Book/Algorithm-Book.github.io/tree/41-todo-doc/assets">
-    //<img src="logo.png" alt="Algorithm Book logo" width="200" height="200">
-  </a>
-</p>
 
 <h3 align="center">알고리즘 북</h3>
 
